@@ -1,7 +1,7 @@
 # where-is-iss
 Where is the ISS right now? Find out where above the earth it is at any given moment!
 
-### Link: Find this app on Heroku! https://warm-reef-45637.herokuapp.com/
+### Link: Find this app on Netlify! https://th-where-is-iss.netlify.app/
 
 ![Imgur](https://i.imgur.com/P602IGO.png)
 ![Imgur](https://i.imgur.com/oqQ8BEJ.png)

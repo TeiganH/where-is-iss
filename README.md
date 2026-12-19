@@ -1,5 +1,5 @@
 # where-is-iss
-Where is the ISS right now? Find out where above the earth it is at any given moment!
+Where is the ISS right now? Find out where above the earth it is at any given moment! (the Leaflet map no longer works)
 
 ### Link: Find this app on Netlify! https://th-where-is-iss.netlify.app/
 
